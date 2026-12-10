@@ -85,6 +85,7 @@ Energy-Dispatch-sim/
 4. 更新 `CHANGELOG.md` 和 `README.md` 的"当前版本"。
 5. 提交：`release: v0.5 ...`，打 tag `v0.5`（可选，但推荐）。
 6. **不再修改** `releases/v0.4/` 及更早目录；发现问题只在新版本修。
+7. 用新的 `index.html` 覆盖桌面最新版本副本：`C:\Users\ven_l\Desktop\能量调度策略-交互式仿真-最新版本.html`。
 
 ## 6. 进 / 不进 Git
 
@@ -93,23 +94,23 @@ Energy-Dispatch-sim/
 - 小体积截图（建议 < 1 MB/张）。
 
 **不进 Git（`.gitignore`）：**
-- `tests/fixtures/`（实测 xlsx/csv，含站点数据）。
+- `tests/fixtures/*.xlsx` / `*.xlsm`（实测样本，含站点数据）。
 - `data/`（本地导出、临时文件）。
 - `node_modules/`、Edge/Chrome 临时 profile、日志。
 - 大文件（> 50 MB）和所有 `*.xlsx` / `*.xlsm` 实测数据。
+- 合成测试数据 `tests/fixtures/grid.csv`、`grid-null.csv` **入库**。
 
-`.gitignore` 建议内容：
+`.gitignore` 内容：
 
 ```gitignore
 # local measured data / fixtures
 data/
-tests/fixtures/
-*.xlsx
-*.xlsm
+tests/fixtures/*.xlsx
+tests/fixtures/*.xlsm
 
 # local tooling
 node_modules/
-.edge-profile*/
+tests/.edge-profile*/
 *.log
 ```
 
@@ -152,24 +153,29 @@ releases/ 历史版本 · docs/ 规范 · tests/ 测试
 实测数据不入库；fixtures 仅本地
 ```
 
-## 10. 本地工作目录建议
-
-仓库之外，建议本地这样放（避免 Downloads 继续变乱）：
+## 10. 本地工作目录（已采用）
 
 ```text
-C:\Users\ven_l\Projects\Energy-Dispatch-sim\
-├─ repo\        # git clone 的仓库
+D:\MoWeixun\Projects\Energy-Dispatch-sim\
+├─ repo\        # git 仓库（MOweixun/Energy-Dispatch-sim）
 ├─ work\        # 下一版草稿（未发布）
 ├─ data\        # 实测导出文件（不进 Git）
+│  └─ raw\      # 原始导出
 └─ archive\     # 旧导出、临时压缩包
 ```
 
-如果暂时不想搬，也可以继续用 Downloads 作为 `work/`，发布时只把整理好的文件复制进仓库；仓库结构不受影响。
+仓库结构不受本地目录影响；发布时只把整理好的文件复制进 `repo/`。
 
----
+## 11. 桌面最新版本（固定规则）
 
-**待你确认的点：**
-1. 是否采用"根 `index.html` + `releases/vX.Y/`"这套结构？
-2. 历史版本是否全部收录（V0.1–V0.4），还是只从 V0.3 开始？
-3. 测试脚本是否随仓库发布（fixtures 仍不入库）？
-4. 是否现在补 `LICENSE`（公开仓库建议 MIT 或按公司要求）？
+- 桌面固定保留一份当前版本：`C:\Users\ven_l\Desktop\能量调度策略-交互式仿真-最新版本.html`。
+- **每次发版后**，用新的 `index.html` 覆盖这份桌面文件；不要在桌面放历史版本。
+- 桌面文件只是查看副本，不是源文件；源文件始终是 `repo/index.html` 和 `repo/releases/vX.Y/app.html`。
+
+## 12. 已确认的做法
+
+1. 采用"根 `index.html` + `releases/vX.Y/`"结构。
+2. 历史版本全部收录：V0.1–V0.4。
+3. 测试脚本随仓库发布；实测 xlsx fixture 不入库，合成 `grid.csv` / `grid-null.csv` 入库。
+4. `LICENSE` 暂缓；公开仓库当前默认保留所有权利，待确认公司/项目要求后再补。
+5. 桌面固定放最新版本副本，发版时覆盖。
