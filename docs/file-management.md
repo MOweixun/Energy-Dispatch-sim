@@ -114,9 +114,9 @@ tests/.edge-profile*/
 *.log
 ```
 
-## 7. 当前 Downloads 文件 → 仓库位置
+## 7. 迁移对照（已完成）
 
-| 现在 | 仓库位置 |
+| 迁移前（Downloads） | 仓库位置 |
 |---|---|
 | `能量调度策略-交互式仿真-V0.4.html` | `releases/v0.4/app.html` + 覆盖根 `index.html` |
 | `能量调度策略-仿真-V0.4-说明.md` | `releases/v0.4/notes.zh.md` |
