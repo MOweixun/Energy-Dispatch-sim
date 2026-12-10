@@ -1,0 +1,13 @@
+# 本地实测数据（含站点数据，不入库）
+data/
+tests/fixtures/*.xlsx
+tests/fixtures/*.xlsm
+
+# 测试临时文件 / 浏览器 profile
+tests/.edge-profile*/
+*.log
+
+# 依赖 / 系统文件
+node_modules/
+.DS_Store
+Thumbs.db
