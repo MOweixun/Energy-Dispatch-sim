@@ -128,11 +128,11 @@ tests/.edge-profile*/
 | `tmp_analysis/energy-v04-tests/*` | `tests/`（fixtures 留在本地） |
 | `JSTH-081 ...csv`（实测数据） | 不进入仓库；本地放 `tests/fixtures/` 或 `data/` |
 
-## 8. GitHub Pages（可选）
+## 8. GitHub Pages（已启用）
 
-- 仓库 Settings → Pages → Source 选 `Deploy from a branch` → `main` / `(root)`。
-- 根目录 `index.html` 会自动成为在线演示入口；历史版本通过 `releases/vX.Y/app.html` 访问。
-- 不需要额外构建步骤。
+- 在线地址：https://moweixun.github.io/Energy-Dispatch-sim/
+- Source：`main` / `(root)`；根目录 `index.html` 即在线演示入口，历史版本通过 `releases/vX.Y/app.html` 访问。
+- 不需要额外构建步骤；每次推送到 `main` 后自动重新构建（约 1 分钟）。
 
 ## 9. README 结构建议
 

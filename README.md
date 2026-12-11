@@ -6,9 +6,8 @@ Dyness 光伏储能 · 能量调度策略交互式仿真。单文件 HTML、零�
 
 ## 在线演示
 
+- 在线：https://moweixun.github.io/Energy-Dispatch-sim/
 - 本地：直接双击根目录 `index.html`，或用浏览器打开。
-- GitHub Pages（可选）：仓库 Settings → Pages → Source 选 `main` / `(root)`，之后访问  
-  `https://moweixun.github.io/Energy-Dispatch-sim/`
 
 ## 快速开始
 
