@@ -61,4 +61,4 @@ node tests/ui-grid-test.mjs
 
 ## 许可
 
-许可证待定。当前仓库未附 LICENSE，默认保留所有权利；如需开源请先确认公司/项目要求。
+[MIT](LICENSE) © 2026 MOweixun

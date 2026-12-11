@@ -49,7 +49,7 @@ Energy-Dispatch-sim/
 ├─ assets/
 │  └─ screenshots/               # README / 说明用截图（可选）
 ├─ .gitignore
-└─ LICENSE                       # 可选；公开仓库建议补一个
+└─ LICENSE                       # MIT（2026 MOweixun）
 ```
 
 ## 3. 各目录职责
@@ -177,5 +177,5 @@ D:\MoWeixun\Projects\Energy-Dispatch-sim\
 1. 采用"根 `index.html` + `releases/vX.Y/`"结构。
 2. 历史版本全部收录：V0.1–V0.4。
 3. 测试脚本随仓库发布；实测 xlsx fixture 不入库，合成 `grid.csv` / `grid-null.csv` 入库。
-4. `LICENSE` 暂缓；公开仓库当前默认保留所有权利，待确认公司/项目要求后再补。
+4. `LICENSE` 已补：MIT（2026 MOweixun）。
 5. 桌面固定放最新版本副本，发版时覆盖。
